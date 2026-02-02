@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" sizes="32x32" type="image/png"
+        href="https://open.spotifycdn.com/cdn/images/favicon32.b64ecc03.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css" class="style css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="leftheader">
+            <img src="menuicon.svg" alt="" class="menuicon">
+            <img src="logo.svg" alt="" class="logoicon">
+            <img src="home.svg" alt="" class="homeicon">
+            <div class="search-container">
+                <img src="search.svg" alt="" class="search-icon" id="searchIcon">
+                <input type="text" placeholder="Search.." class="search-field" id="searchField">
+            </div>
+        </div>
+        <img src="profie.svg" alt="" class="profileicon">
+        <div class="rightheader">
+            <div class="login">
+                <button>Login</button>
+                <button>SignUp</button>
+            </div>
+        </div>
+    </div>
+    <div class="body">
+        <div class="leftbody">
+            <div class="lefthead">
+                <p>Your Library</p>
+                <button class="Create">+ Create</button>
+            </div>
+            <div class="leftmid">
+                <ul>
+
+                </ul>
+            </div>
+            <footer class="leftfooter">
+                <div class="footer-links">
+                    <a href="#">Legal</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Safety & Privacy center</a>
+                    <a href="#">Privacy policy</a>
+                    <a href="#">About Ads</a>
+                    <a href="#">Accessibility</a>
+                </div>
+                <button class="language-btn">🌐 English</button>
+            </footer>
+        </div>
+        <div class="rightbody">
+            <h2 id="rightheader">Spotify playlists</h2>
+            <div class="cardContainer">
+
+            </div>
+            <div class="resobar">
+                <div class="songplay">
+                    <div class="songinfo">
+
+                    </div>
+                    <div class="songbuttons">
+                        <img id="prev" src="prev.svg" alt="" class="prev">
+                        <img id="resoplay" src="resoplay.svg" alt="" class="resoplay">
+                        <img id="next" src="next.svg" alt="" class="next">
+                    </div>
+                    <div class="songtime">
+
+                    </div>
+                </div>
+                <div class="timebar">
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
